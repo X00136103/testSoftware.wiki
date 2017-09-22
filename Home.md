@@ -8,4 +8,4 @@
 
 **other times it's in bold**
 
-_but it's always text_
+but it's always _text_
