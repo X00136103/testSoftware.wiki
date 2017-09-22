@@ -29,3 +29,5 @@ Quality is a difficult concept to define. When it comes to software, 'quality' i
 **Maintainability** encompasses the support of the program. How easy is it to add new features? How quickly and easily are bugs fixed?
 
 **Portability** is a measure of how easily the program can be brought to new platforms. The game 'Doom', released in 1993, has been constantly ported to every single modern system due to how the program was originally designed, so people can still play it today, even on hardware and software that didn't exist when it was released.
+
+![gay](https://i.imgur.com/kmTbEhN.png)
